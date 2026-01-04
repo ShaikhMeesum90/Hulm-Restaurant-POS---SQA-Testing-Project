@@ -1,7 +1,7 @@
 # 🍽️ Hulm Restaurant POS - SQA Testing Project
 
 ![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen)
-![Test Coverage](https://img.shields.io/badge/Test%20Coverage-92%25-blue)
+![Test Coverage](https://img.shields.io/badge/Test%20Coverage-98%25-blue)
 ![Bug Count](https://img.shields.io/badge/Bugs%20Found-34-red)
 ![App Version](https://img.shields.io/badge/Version-2.1-orange)
 
